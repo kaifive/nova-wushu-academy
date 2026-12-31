@@ -15,6 +15,7 @@ jobs:
           node-version: 18
           cache: npm
       - run: npm ci
+      - run: npm run lint
       - run: npm run build
 
   # Merges Dependabot patch/minor PRs once the checks above pass. Majors stay open
